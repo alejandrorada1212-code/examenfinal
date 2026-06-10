@@ -1,0 +1,1 @@
+idCarrito,idUsuario,productos,pagado,bono50

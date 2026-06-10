@@ -1,0 +1,1 @@
+idOrden,idUsuario,idCarrito,productos,subtotal,impuestos,envio,descuento,total
